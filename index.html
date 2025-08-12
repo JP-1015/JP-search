@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Canada Price Finder</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search Canadian retailers for the best price and compatible alternatives.">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="container">
+    <img src="assets/logo.png" alt="JP Find It" style="max-height:80px;">
+    <h1>JP Find It</h1>
+    <p class="subtitle">Best price across Best Buy, Canadian Tire, Walmart, Costco, Staples, The Source, London Drugs, Amazon, Visions</p>
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search for a product (e.g., 'Samsung 55" TV', 'AirPods Pro')" autofocus>
+      <button id="searchBtn">Search</button>
+    </div>
+    <div class="toggles">
+      <label><input type="checkbox" id="aiToggle"> AI recommendations</label>
+      <label><input type="checkbox" id="salesToggle"> Show best sales</label>
+      <label><input type="checkbox" id="micToggle"> Made in Canada only</label>
+    </div>
+    <div class="chips" id="categories"></div>
+    <details class="advanced">
+      <summary>Retailers</summary>
+      <div class="retailers" id="retailers"></div>
+      <small>Tip: You can disable stores you don't want included.</small>
+    </details>
+  </header>
+
+  <main class="container">
+    <section id="status" class="status"></section>
+    <section id="results"></section>
+  </main>
+
+  <footer class="container">
+    <p>Built for GitHub Pages. No login required. Data sources are adapters; live prices need API keys or a proxy. <a href="README.md">Read how to connect real stores →</a></p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

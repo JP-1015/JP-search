@@ -1,0 +1,326 @@
+[
+  {
+    "store": "Best Buy",
+    "title": "Samsung 55\" 4K QLED TV QN55Q80C",
+    "model": "QN55Q80C",
+    "sku": "123",
+    "price": 999.99,
+    "msrp": 1299.99,
+    "url": "https://example.com",
+    "rating": 4.3,
+    "review_count": 128,
+    "pros": [
+      "Bright picture",
+      "Great gaming features"
+    ],
+    "cons": [
+      "Average black levels",
+      "No Dolby Vision"
+    ],
+    "image": "",
+    "category": "TVs"
+  },
+  {
+    "store": "Walmart",
+    "title": "Samsung 55\" 4K QLED TV QN55Q80CA",
+    "model": "QN55Q80CA",
+    "sku": "w-321",
+    "price": 949.0,
+    "msrp": 1299.0,
+    "url": "https://example.com",
+    "rating": 4.2,
+    "review_count": 83,
+    "pros": [
+      "Value",
+      "Good upscaling"
+    ],
+    "cons": [
+      "Glare in bright rooms"
+    ],
+    "image": "",
+    "category": "TVs"
+  },
+  {
+    "store": "Visions",
+    "title": "Samsung 55\" 4K QLED TV QN55Q80C (2023)",
+    "model": "QN55Q80C",
+    "sku": "v-88",
+    "price": 979.0,
+    "msrp": 1299.0,
+    "url": "https://example.com",
+    "rating": 4.4,
+    "review_count": 90,
+    "pros": [
+      "Low input lag",
+      "HDR pop"
+    ],
+    "cons": [
+      "Blooming in dark scenes"
+    ],
+    "image": "",
+    "category": "TVs"
+  },
+  {
+    "store": "Costco",
+    "title": "Samsung 55\" 4K QLED TV QN55Q80C (Costco model)",
+    "model": "QN55Q80C-C",
+    "sku": "c-88",
+    "price": 969.99,
+    "msrp": 1299.99,
+    "url": "https://example.com",
+    "rating": 4.5,
+    "review_count": 220,
+    "pros": [
+      "Costco warranty",
+      "Good brightness"
+    ],
+    "cons": [
+      "Remote feels cheap"
+    ],
+    "image": "",
+    "category": "TVs"
+  },
+  {
+    "store": "The Source",
+    "title": "LG 55\" OLED C3 4K TV OLED55C3PUA",
+    "model": "OLED55C3PUA",
+    "sku": "ts-55",
+    "price": 1499.99,
+    "msrp": 1999.99,
+    "url": "https://example.com",
+    "rating": 4.7,
+    "review_count": 350,
+    "pros": [
+      "Perfect blacks",
+      "Great motion"
+    ],
+    "cons": [
+      "Risk of burn-in",
+      "Price"
+    ],
+    "image": "",
+    "category": "TVs"
+  },
+  {
+    "store": "London Drugs",
+    "title": "LG 55\" OLED C3 4K TV OLED55C3",
+    "model": "OLED55C3",
+    "sku": "ld-55",
+    "price": 1479.99,
+    "msrp": 1999.99,
+    "url": "https://example.com",
+    "rating": 4.7,
+    "review_count": 410,
+    "pros": [
+      "Stunning contrast",
+      "Gaming ready"
+    ],
+    "cons": [
+      "Reflections",
+      "Price"
+    ],
+    "image": "",
+    "category": "TVs"
+  },
+  {
+    "store": "Best Buy",
+    "title": "Sony WH-1000XM5 Wireless Noise-Cancelling Headphones",
+    "model": "WH1000XM5",
+    "sku": "555",
+    "price": 449.99,
+    "msrp": 499.99,
+    "url": "https://example.com",
+    "rating": 4.6,
+    "review_count": 2100,
+    "pros": [
+      "Top-tier ANC",
+      "Comfortable"
+    ],
+    "cons": [
+      "Pricey"
+    ],
+    "image": "",
+    "category": "Headphones"
+  },
+  {
+    "store": "Amazon",
+    "title": "Sony WH-1000XM5 Wireless Headphones",
+    "model": "WH1000XM5/B",
+    "sku": "amz-555",
+    "price": 399.99,
+    "msrp": 499.99,
+    "url": "https://example.com",
+    "rating": 4.7,
+    "review_count": 12000,
+    "pros": [
+      "Battery life",
+      "Sound quality"
+    ],
+    "cons": [
+      "Touch controls finicky"
+    ],
+    "image": "",
+    "category": "Headphones"
+  },
+  {
+    "store": "Staples",
+    "title": "Sony WH-1000XM5 Over-Ear Noise Cancelling Headphones",
+    "model": "WH1000XM5",
+    "sku": "st-555",
+    "price": 429.99,
+    "msrp": 499.99,
+    "url": "https://example.com",
+    "rating": 4.5,
+    "review_count": 980,
+    "pros": [
+      "Great mic",
+      "Good app"
+    ],
+    "cons": [
+      "Expensive"
+    ],
+    "image": "",
+    "category": "Headphones"
+  },
+  {
+    "store": "Canadian Tire",
+    "title": "Sony WH-1000XM5 Wireless Headphones (Black)",
+    "model": "WH1000XM5",
+    "sku": "ct-555",
+    "price": 499.99,
+    "msrp": 499.99,
+    "url": "https://example.com",
+    "rating": 3.9,
+    "review_count": 40,
+    "pros": [
+      "ANC works"
+    ],
+    "cons": [
+      "Overpriced at CT"
+    ],
+    "image": "",
+    "category": "Headphones"
+  },
+  {
+    "store": "Walmart",
+    "title": "Google Nest Thermostat (2022)",
+    "model": "GA02081-CA",
+    "sku": "wm-22",
+    "price": 149.0,
+    "msrp": 179.0,
+    "url": "https://example.com",
+    "rating": 4.1,
+    "review_count": 3000,
+    "pros": [
+      "Easy install",
+      "Design"
+    ],
+    "cons": [
+      "Occasional connectivity"
+    ],
+    "image": "",
+    "category": "Smart Home"
+  },
+  {
+    "store": "Best Buy",
+    "title": "Google Nest Thermostat",
+    "model": "GA02081CA",
+    "sku": "b-22",
+    "price": 169.99,
+    "msrp": 179.99,
+    "url": "https://example.com",
+    "rating": 4.0,
+    "review_count": 2200,
+    "pros": [
+      "Energy reports",
+      "Good app"
+    ],
+    "cons": [
+      "No HomeKit"
+    ],
+    "image": "",
+    "category": "Smart Home",
+    "made_in_canada": true
+  },
+  {
+    "store": "Amazon",
+    "title": "Google Nest Thermostat (Snow)",
+    "model": "GA02081-CA",
+    "sku": "amz-22",
+    "price": 144.99,
+    "msrp": 179.99,
+    "url": "https://example.com",
+    "rating": 3.8,
+    "review_count": 5000,
+    "pros": [
+      "Price",
+      "Look"
+    ],
+    "cons": [
+      "Setup quirks"
+    ],
+    "image": "",
+    "category": "Smart Home"
+  },
+  {
+    "store": "Visions",
+    "title": "Sonos Beam (Gen 2) Soundbar",
+    "model": "BEAM2",
+    "sku": "v-999",
+    "price": 559.0,
+    "msrp": 599.0,
+    "url": "https://example.com",
+    "rating": 4.4,
+    "review_count": 1200,
+    "pros": [
+      "Dolby Atmos",
+      "Compact"
+    ],
+    "cons": [
+      "No DTS"
+    ],
+    "image": "",
+    "category": "Sound",
+    "made_in_canada": true
+  },
+  {
+    "store": "London Drugs",
+    "title": "Sonos Beam Gen 2",
+    "model": "BEAM2G2",
+    "sku": "ld-999",
+    "price": 579.99,
+    "msrp": 599.99,
+    "url": "https://example.com",
+    "rating": 4.5,
+    "review_count": 800,
+    "pros": [
+      "Great sound",
+      "Easy setup"
+    ],
+    "cons": [
+      "Price"
+    ],
+    "image": "",
+    "category": "Sound"
+  },
+  {
+    "store": "Costco",
+    "title": "Sonos Beam (Gen 2) with Sub Mini Bundle",
+    "model": "BEAM2BUNDLE",
+    "sku": "c-999",
+    "price": 799.99,
+    "msrp": 899.99,
+    "url": "https://example.com",
+    "rating": 4.6,
+    "review_count": 500,
+    "pros": [
+      "Value bundle",
+      "Big bass"
+    ],
+    "cons": [
+      "Bundle only"
+    ],
+    "image": "",
+    "category": "Sound"
+  }
+]
